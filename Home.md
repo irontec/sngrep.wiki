@@ -21,7 +21,7 @@ On most systems the commands to build will be the standard atotools procedure:
     make install (as root)
 
 The configure process will check for needed dependencies:
- - libncurse5 - for UI , windows, panels.
+ - libncurses5 - for UI , windows, panels.
  - libpcap - for capturing packets from devices and reading them from PCAP files.
  - libssl - (optional) for TLS transport
 
