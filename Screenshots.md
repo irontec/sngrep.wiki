@@ -10,6 +10,9 @@
 ## Message Diff Window
 ![call_list](http://irontec.github.io/sngrep/images/msg_diff.png)
 
-## Display Filters Window
-![call_list](http://irontec.github.io/sngrep/images/filterig.png)
+## Other dialogs
+#### Filters dialog
+![call_list](http://irontec.github.io/sngrep/images/filtering.png)
+#### Save dialog
+![call_list](http://irontec.github.io/sngrep/images/save.png)
 
