@@ -1,5 +1,5 @@
 #### Call List window
-The first window that sngrep shows is Call List window and display the different SIP Call-Ids found in messages. The displayed columns depends on your terminal width and your custom configuaration. 
+The first window that sngrep shows is Call List window and display the different SIP Call-Ids found in messages. The displayed columns depends on your terminal width and your custom configuration. 
 
 ![call_list](http://irontec.github.io/sngrep/images/call_list.png)
 
