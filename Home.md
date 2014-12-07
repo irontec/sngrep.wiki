@@ -53,31 +53,21 @@ Or displaying all SIP packets for a given host in sip_capture.pcap PCAP file
     sngrep -I /tmp/sip_capture.pcap host 10.10.1.50 
  
 ### Interface
+There are multiple windows to provide different information:
+* [Call List Window](https://github.com/irontec/sngrep/wiki/CallList): Allows to select the calls to be displayed
+* [Call Flow Window](https://github.com/irontec/sngrep/wiki/CallFlow): Shows a diagram of source and destiny of messages
+* [Call Raw Window](https://github.com/irontec/sngrep/wiki/CallRaw): Display SIP messages texts (useful for copy messages to clipboard)
+* [Message Diff Window](https://github.com/irontec/sngrep/wiki/MessageDif): Displays diferences between two SIP messages
+
+[[Here|Screenshots]] are see some screens of sngrep windows.
+
 #### General Keybindings
 Most of the program windows have a help dialog with a brief description and useful keybindings. There are some keybindings that can be use anywhere in the program:
 *  **F1 or h**: Show current window help and keybindings.
 *  **ESC or q**: Go back to the previous window
 *  **F8 or c**: Turns on/off colors
 
-#### Call List window
-The first window that sngrep shows is Call List window and display the different SIP Call-Ids found in messages. The displayed columns depends on your terminal width and your custom configuaration. 
-
-You can move between dialogs with _arrow keys_ and selected them using _Spacebar_. Selecting multiple dialogs will display all them in Call flow window and Call Raw window, and will allow to save only the selected message dialogs to a PCAP file.
-
-Keybindings:
-* **Arrow keys**: Move through the list
-* **Enter**: Display selected dialog(s) message flow
-* **F2 or s**: Save selected/all dialog(s) to a PCAP file
-* **F3 or / or TAB**: Enter a display filter. This filter will be applied to the text lines in the list
-* **F4 or x**: Display current selected dialog and its related one.
-* **F5**: Clear call list
-* **F6 or r**: Display selected dialog(s) messages in raw text
-* **F7 or f**: Show advanded filters dialogs
-* **F9 or l**: Turn on/off address resolution if enabled
-
-
  
-
 
 
 
