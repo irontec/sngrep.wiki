@@ -1,11 +1,13 @@
 #### Call List window
 The first window that sngrep shows is Call List window and display the different SIP Call-Ids found in messages. The displayed columns depends on your terminal width and your custom configuaration. 
 
+![call_list](http://irontec.github.io/sngrep/images/call_list.png)
+
 You can move between dialogs with _arrow keys_ and selected them using _Spacebar_. Selecting multiple dialogs will display all them in Call flow window and Call Raw window, and will allow to save only the selected message dialogs to a PCAP file.
 
 Keybindings:
 * **Arrow keys**: Move through the list
-* **Enter**: Display selected dialog(s) message flow
+* **Enter**: Display current or selected dialog(s) message flow
 * **F2 or s**: Save selected/all dialog(s) to a PCAP file
 * **F3 or / or TAB**: Enter a display filter. This filter will be applied to the text lines in the list
 * **F4 or x**: Display current selected dialog and its related one.
