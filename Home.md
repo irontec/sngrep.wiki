@@ -67,8 +67,17 @@ Most of the program windows have a help dialog with a brief description and usef
 *  **ESC or q**: Go back to the previous window
 *  **F8 or c**: Turns on/off colors
 
- 
-
-
+## Frequent Asked Questions
+<dl>
+  <dt>What does sngrep stands for?</dt>
+  <dd>The first versions of sngrep used ngrep to capture sip packets and parse its output. This changed in 0.1.0 release, where libpcap was used instead. sngrep was designed to be used with the same command line arguments that my co-workers used for ngrep, just adding s at the beggining. The s of sngrep will stand for SIP.</dd>
+  <dt>Why a new tool from network filtering?</dt>
+  <dd>Don't know. I didn't find any console tool that will display call flows.</dd>
+  <dt>Extended Call flow window doesn't work</dt>
+  <dd>If you want to make relations between different dialogs (extended callflow)
+   a header must be present in of the dialogs referencing the other one.
+   This header can be X-CID or X-Call-ID and must contain the Call-ID of the 
+   other related dialog.</dd>
+</dl>
 
 
