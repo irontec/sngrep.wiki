@@ -9,6 +9,7 @@
     * [[Call Raw|CallRaw]]
     * [[Filters|Filters]]
     * [[Message Diff|MessageDiff]]
+* [[Configuration|Configuration]]
 * [[Screenshots|Screenshots]]
 * [[Doxygen|Home#doxygen]]
 * [[FAQ|Home#frequent-asked-questions]]
