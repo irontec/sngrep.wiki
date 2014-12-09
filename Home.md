@@ -1,3 +1,4 @@
+![Logo](http://irontec.github.io/sngrep/images/logo.png)
 ## What is sngrep? 
 
 sngrep is a terminal tool that groups SIP (Session Initiation Protocol) Messages by Call-Id, and displays them in arrow flows similar to the used in SIP RFCs. 
