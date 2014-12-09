@@ -54,10 +54,10 @@ Or displaying all SIP packets for a given host in sip_capture.pcap PCAP file
  
 ### Interface
 There are multiple windows to provide different information:
-* [Call List Window](https://github.com/irontec/sngrep/wiki/CallList): Allows to select the calls to be displayed
-* [Call Flow Window](https://github.com/irontec/sngrep/wiki/CallFlow): Shows a diagram of source and destiny of messages
-* [Call Raw Window](https://github.com/irontec/sngrep/wiki/CallRaw): Display SIP messages texts (useful for copy messages to clipboard)
-* [Message Diff Window](https://github.com/irontec/sngrep/wiki/MessageDif): Displays diferences between two SIP messages
+* [[Call List Window|CallList]]: Allows to select the calls to be displayed
+* [[Call Flow Window|CallFlow]]: Shows a diagram of source and destiny of messages
+* [[Call Raw Window|CallRaw]]: Display SIP messages texts (useful for copy messages to clipboard)
+* [[Message Diff Window|MessageDiff]]: Displays diferences between two SIP messages
 
 [[Here|Screenshots]] are see some screens of sngrep windows.
 
