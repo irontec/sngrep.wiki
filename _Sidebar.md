@@ -3,7 +3,7 @@
 * [[How To Use|Home#how-to-use]]
   * [[Command line|Home#command-line-arguments]]
   * [[Interface|Home#interface]]
-    * [[General Keybidings|Home#general-keybindings]]
+    * [[General Keybindings|Home#general-keybindings]]
     * [[Call List|CallList]]
     * [[Call Flow|CallFlow]]
     * [[Call Raw|CallRaw]]
