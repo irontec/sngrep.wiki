@@ -11,4 +11,4 @@
     * [[Message Diff|MessageDiff]]
 * [[Screenshots|Screenshots]]
 * [[Doxygen|Home#doxygen]]
-* [[FAQ|Home#faq]]
+* [[FAQ|Home#frequent-asked-questions]]
