@@ -3,6 +3,6 @@ This window will compare two messages. Right now the comparison is done searchin
 
 You can reach this window by selecting two messages using _Spacebar_ in [[Call Flow window|CallFlow]]
 
-[![msg_diff](http://irontec.github.io/sngrep/images/call_flow.png)]
-(http://irontec.github.io/sngrep/images/call_flow.png)
+[![msg_diff](http://irontec.github.io/sngrep/images/msg_diff.png)]
+(http://irontec.github.io/sngrep/images/msg_diff.png)
 
