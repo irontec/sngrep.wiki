@@ -11,7 +11,7 @@ You can move between messages using _arrow keys_ and select them using _Spacebar
 Keybindings:
 * **Arrow keys**: Move through messages
 * **Enter**: Display current message raw (so you can copy payload)
-* **F2 or d**: Only show messages that has SDP content
+* **F2 or d**: Toggle SDP info instead of Method/ResponseCode in arrows
 * **F3 or t**: Toggle message preview side panel
 * **F4 or x**: Show current dialog and its extended one
 * **F5 or s**: Show one column per address
@@ -20,7 +20,7 @@ Keybindings:
 * **F9 or l**: Turn on/off address resolution if enabled
 * **9 and 0**: Increase/Decrease preview side panel
 * **T**: Restore preview side panel size
-* **D**: Toggle SDP info instead of Method/ResponseCode in arrows
+* **D**: Only show messages that has SDP content
 
 There are several color modes to display the arrows:
 * **By Method/Response**: Red for Method, Green for Responses (ACK is considered response on purpose (tobefixed))
