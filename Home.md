@@ -28,6 +28,7 @@ The configure process will check for needed dependencies:
 
 If you don't want TLS support, you can disable it passing _--disable-openssl_ flag to configure.
 
+You can find [[detailed instructions for some distributions|Building]] on building wiki.
 ## How to use 
 ### Command line arguments
 There are some arguments that can be used from the command line to change the default sngrep behaviour
