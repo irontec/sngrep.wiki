@@ -1,0 +1,26 @@
+# Building from sources
+## Installing dependencies
+### Debian/Ubuntu
+Install required packages from repository:
+    
+    # apt-get update
+    # apt-get install libpcap-dev libncurses5-dev libssl-dev git make
+
+### CentOS/Fedora
+Install required packages from repository:
+
+    # yum install ncurses-devel make libpcap-devel openssl-devel git gcc 
+
+### ArchLinux
+Install required packages from repository:
+
+    # pacman -Sy ncurses libpcap openssl git gcc sed make
+
+## Compiling the sources
+Clone the github repository and check that all prerequisites are fulfilled.
+
+    $ git clone https://github.com/irontec/sngrep
+    $ cd sngrep
+    $ ./configure
+    $ make
+    # make install    # (as root)
