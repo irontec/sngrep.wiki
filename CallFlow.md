@@ -1,5 +1,5 @@
 #### Call Flow window
-This window will a flow diagram of the selected dialogs' messages.
+This window displays a flow diagram of the selected dialogs' messages.
 
 [![call_flow](http://irontec.github.io/sngrep/images/call_flow.png)]
 (http://irontec.github.io/sngrep/images/call_flow.png)
