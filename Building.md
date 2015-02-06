@@ -21,6 +21,7 @@ Clone the github repository and check that all prerequisites are fulfilled.
 
     $ git clone https://github.com/irontec/sngrep
     $ cd sngrep
+    $ ./bootstrap.sh
     $ ./configure
     $ make
     # make install    # (as root)
