@@ -17,6 +17,7 @@ Download [the latest release](https://github.com/irontec/sngrep/releases) (or cl
 
 On most systems the commands to build will be the standard atotools procedure:
 
+    ./bootstrap.sh
     ./configure
     make
     make install (as root)
