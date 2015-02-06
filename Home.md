@@ -67,7 +67,7 @@ There are multiple windows to provide different information:
 Most of the program windows have a help dialog with a brief description and useful keybindings. There are some keybindings that can be use anywhere in the program:
 *  **F1 or h**: Show current window help and keybindings.
 *  **ESC or q**: Go back to the previous window
-*  **F8 or c**: Toggle Message syntax highlight
+*  **F8 or C**: Toggle Message syntax highlight
 
 ## Frequent Asked Questions
 <dl>
