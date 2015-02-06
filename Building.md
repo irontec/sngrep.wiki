@@ -4,7 +4,7 @@
 Install required packages from repository:
     
     # apt-get update
-    # apt-get install libpcap-dev libncurses5-dev libssl-dev git make
+    # apt-get install git autoconf automake gcc make libncurses-dev libpcap-dev libssl-dev
 
 ### CentOS/Fedora
 Install required packages from repository:
