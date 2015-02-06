@@ -4,12 +4,14 @@
 Install required packages from repository:
     
     # apt-get update
-    # apt-get install git autoconf automake gcc make libncurses-dev libpcap-dev libssl-dev
+    # apt-get install git autoconf automake gcc make \
+      libncurses-dev libpcap-dev libssl-dev
 
 ### CentOS/Fedora
 Install required packages from repository:
 
-    # yum install ncurses-devel make libpcap-devel openssl-devel git gcc autoconf automake
+    # yum install ncurses-devel make libpcap-devel \
+        openssl-devel git gcc autoconf automake
 
 ### ArchLinux
 Install required packages from repository:
