@@ -9,7 +9,7 @@ Install required packages from repository:
 ### CentOS/Fedora
 Install required packages from repository:
 
-    # yum install ncurses-devel make libpcap-devel openssl-devel git gcc 
+    # yum install ncurses-devel make libpcap-devel openssl-devel git gcc autoconf
 
 ### ArchLinux
 Install required packages from repository:
