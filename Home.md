@@ -12,6 +12,7 @@ Features:
 * Save captured packets to PCAP file
 
 ## Installing
+### Building from sources
 
 Download [the latest release](https://github.com/irontec/sngrep/releases) (or clone the GIT repository)
 
@@ -26,10 +27,21 @@ The configure process will check for needed dependencies:
  - libncurses5 - for UI , windows, panels.
  - libpcap - for capturing packets from devices and reading them from PCAP files.
  - libssl - (optional) for TLS transport
+ - libncursesw5 - (optional) for UI, windows, panels (wide-character support)
 
-If you don't want TLS support, you can disable it passing _--disable-openssl_ flag to configure.
+You can pass following flags to ./configure to enable some features
 
-You can find [[detailed instructions for some distributions|Building]] on building wiki.
+  - --enable-openssl : Adds OpenSSL support, allows sngrep to parse TLS captured messages
+  - --enable-unicode : Adds Ncurses wide-character support, for UTF-8 terminals
+
+You can find [[detailed instructions for some distributions|Building]].
+
+### Binaries
+OSX users can install sngrep using [homebrew](https://github.com/Homebrew/homebrew)
+
+    brew install sngrep
+
+
 ## How to use 
 ### Command line arguments
 There are some arguments that can be used from the command line to change the default sngrep behaviour
