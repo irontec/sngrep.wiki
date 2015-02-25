@@ -31,7 +31,7 @@ The configure process will check for needed dependencies:
 
 You can pass following flags to ./configure to enable some features
 
-  - --enable-openssl : Adds OpenSSL support, allows sngrep to parse TLS captured messages
+  - --with-openssl : Adds OpenSSL support, allows sngrep to parse TLS captured messages
   - --enable-unicode : Adds Ncurses wide-character support, for UTF-8 terminals
 
 You can find [[detailed instructions for some distributions|Building]].
