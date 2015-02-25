@@ -1,4 +1,3 @@
-# Building from sources
 ## Installing dependencies
 ### Debian/Ubuntu
 Install required packages from repository:
