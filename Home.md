@@ -48,12 +48,12 @@ There are some arguments that can be used from the command line to change the de
 
      sngrep [-IO pcap_dump] [-d dev] [-k keyfile] [-c] [<bpf filter>]
 
-* **-I or --input <filename.pcap>**: Read packets from pcap file instead of network devices. This option can be used with bpf filters
-* **-O or --output <filename.pcap>**: Save all captured packets to a pcap file
-* **-d or --device <device>**: Live capture from network device (by default, sngrep captures from all devices)
-* **-k or --keyfile <keyfile.pem>**: Use private keyfile to decrypt TLS captured packets
-* **-c or --calls**: Only display dialogs starting with an INVITE request
-* **<bpf filter>**: Filter captured/readed packets using a [BPF filter](http://biot.com/capstats/bpf.html)
+* `-I or --input <filename.pcap>`: Read packets from pcap file instead of network devices. This option can be used with bpf filters
+* `-O or --output <filename.pcap>`: Save all captured packets to a pcap file
+* `-d or --device <device>`: Live capture from network device (by default, sngrep captures from all devices)
+* `-k or --keyfile <keyfile.pem>`: Use private keyfile to decrypt TLS captured packets
+* `-c or --calls`: Only display dialogs starting with an INVITE request
+* `<bpf filter>`: Filter captured/readed packets using a [BPF filter](http://biot.com/capstats/bpf.html)
 
 For example, capturing all SIP packets from all devices that has source or destiny port 5060
 
@@ -94,5 +94,4 @@ Most of the program windows have a help dialog with a brief description and usef
    This header can be X-CID or X-Call-ID and must contain the Call-ID of the 
    other related dialog.</dd>
 </dl>
-
 
