@@ -14,12 +14,12 @@ deb http://packages.irontec.com/ubuntu trusty main
 
 Install Repository key
 
-    # wget http://packages.irontec.com/public.key -q -O - | apt-key add -
+    wget http://packages.irontec.com/public.key -q -O - | apt-key add -
 
 Install the package
 
-    # apt-get update
-    # apt-get install sngrep
+    apt-get update
+    apt-get install sngrep
 
     
 ## CentOS/Fedora
