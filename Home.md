@@ -34,7 +34,7 @@ You can pass following flags to ./configure to enable some features
   - --with-openssl : Adds OpenSSL support, allows sngrep to parse TLS captured messages
   - --enable-unicode : Adds Ncurses wide-character support, for UTF-8 terminals
 
-You can find [[detailed instructions for some distributions|Building from sources]].
+You can find [[detailed instructions for some distributions|Building]].
 
 ### Binaries
 OSX users can install sngrep using [homebrew](https://github.com/Homebrew/homebrew)
