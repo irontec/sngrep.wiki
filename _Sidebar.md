@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Installing Binaries]]
-* [[Building from sources]]
+* [[Building from sources|Building]]
 * [[How To Use|Home#how-to-use]]
   * [[Command line|Home#command-line-arguments]]
   * [[Interface|Home#interface]]
