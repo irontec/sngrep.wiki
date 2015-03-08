@@ -2,7 +2,7 @@
 You can use Irontec repositories for some of Debian and Ubuntu releases. 
 Binaries are built only for amd64 and i386 architectures right now.
 
-Add **one** of the following to yout _/etc/apt/sources.list_
+Add **ONE** of the following to yout _/etc/apt/sources.list_
 
 ```
 deb http://packages.irontec.com/debian squeeze main
