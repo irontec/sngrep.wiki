@@ -1,16 +1,18 @@
-## Debian/Ubuntu
-You can use Irontec repositories for some of Debian and Ubuntu releases. 
-Binaries are built only for amd64 and i386 architectures right now.
+## Debian / Ubuntu
+You can use Irontec repositories for some of Debian and Ubuntu releases. <br/>
+Binaries are built only for amd64 and i386 architectures right now with all supported features enabled.
 
-Add **ONE** of the following to yout _/etc/apt/sources.list_
+###### Debian
+Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
+Replace _dist_ with **squeeze**, **wheezy** or **jessie**
 
-```
-deb http://packages.irontec.com/debian squeeze main
-deb http://packages.irontec.com/debian wheezy main
-deb http://packages.irontec.com/debian jessie main
-deb http://packages.irontec.com/ubuntu precise main
-deb http://packages.irontec.com/ubuntu trusty main
-```
+<pre>deb http://packages.irontec.com/debian <i>dist</i> main</pre>
+
+###### Ubuntu
+Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
+Replace _dist_ with **trusty**, **precise** or **utopic**
+
+<pre>deb http://packages.irontec.com/ubuntu <i>dist</i> main</pre>
 
 Install Repository key
 
@@ -22,6 +24,21 @@ Install the package
     apt-get install sngrep
 
     
-## CentOS/Fedora
-In Progress
+## CentOS / Fedora / RHEL
+You can use Irontec repositories for some of CentOS (5,6,7), Fedora (20,21) and Red Hat versions (5,6,7). <br/>
+Binaries are built only for amd64 and i386 architectures without SSL support.
 
+Add Irontec repo information to _/etc/yum.repo.d/irontec.repo_ <br/>
+Replace _dist_ with **centos**, **fedora** or **rhel**.
+
+<pre>[irontec]
+name=Irontec RPMs repository
+baseurl=http://packages.irontec.com/<i>dist</i>/$releasever/$basearch/</pre>
+
+Add Irontec repositories public key:
+
+    rpm --import http://packages.irontec.com/public.key
+
+And install the package
+
+    yum install sngrep
