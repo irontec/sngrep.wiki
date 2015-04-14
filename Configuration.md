@@ -71,3 +71,61 @@ Here's a list of Call attributes:
 |state|19|Call State (if dialog is a call)|
 |convdur|7|Conversation duration (since first 200 OK to BYE) |
 |totaldur|8|Total call duration (since INVITE to last message)|
+
+#### Keybindings
+All sngrep keybindings can be configured using `bind` and `unbind` directives. Each screens handles a couple of actions, which can have multiple key binded. You can remove default keybindings and remap the same key to other actions.
+
+`bind <action> <keycode>`
+`unbind <action> <keycode>`
+
+Keycode can be:
+* A lowercase letter 
+* An Uppercase letter
+* A letter with `^` or `Ctrl-` preffix
+* One special keycode: `Space`, `Esc`, `Enter`
+
+Action can be one of the following:
+
+| action | default bindings | description |
+| ------------- | ------------- | ------------- |
+|up|Up,j|Move up|
+|down|Down,k|Move down|
+|left|Left|Move left|
+|right|Right|Move right|
+|delete|Delete|Remove one character|
+|backspace|BackSpace|Remove one character|
+|npage|NextPage,Ctrl-F|Next page|
+|ppage|PrevPage,Ctrl-B|Previous page|
+|hnpage|Ctrl-D|Half next page|
+|hppage|Ctrl-U|Half previous page|
+|begin|Home,Ctrl-A|Move to the begining of field|
+|end|End,Ctrl-F|Move to the end of field|
+|pfield|Tab|Move to previous field|
+|nfield|Tab|Move to next field|
+|clear|Ctrl-U|Clear current field|
+|clearcalls|F5|Clear call list|
+|togglesyntax|F8,C|Toggle Payload syntax|
+|colormode|F7,c|Change arrows color mode|
+|togglehostname|F9|Toggle displaying hostnames|
+|pause|p|Pause online capture|
+|prevscreen|Esc,q,Q|Go to previous screen|
+|help|F1,h,H,?|Show help popup for current screen|
+|raw|F6,r,R|Show call raw screen|
+|flow|Enter|Show call flow screen|
+|flowex|F4,x,X|Show call flow extended screen|
+|filters|F7,f,F|Show filters popup|
+|columns|F10,t,T|Show columns popup|
+|columnup|-|Move column up in the column list|
+|columndown|+|Move column down in the column list|
+|search|F3,/,Tab|Focus Display filter box|
+|save|F2,s,S|Show save dialog|
+|select|Space|Select current dialog/message|
+|rtp|f|Show current rtp packet flow|
+|rawpreview|F3,t|Toggle payload preview in call flow|
+|morerawpreview|9|Increase payload preview size|
+|lessrawpreview|0|Decrease payload preview size|
+|resetrawpreview|T|Reset payload preview size|
+|onlysdp|D|Only show messages with sdp content|
+|sdpinfo|F2,d|Show First SDP address in message arrows|
+|compress|F5,s|Compress view to only display one column per IP address|
+|hintalt|K|Show alternative keybind in bottom bar|
