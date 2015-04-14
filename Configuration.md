@@ -15,7 +15,7 @@ Format: `set <option> <value>`
 |syntax| on \| off|on| Enable/Disable SIP Payload syntax highlighting.|
 |syntax.tag| on \| off|off| Enable/Disable tag syntax highlighting.|
 |syntax.branch| on \| off|off| Enable/Disable branch syntax highlighting.|
-|hint_key_alt| on \| off|off| Display alternative keybinding hint in bottom bar.|
+|hintkeyalt| on \| off|off| Display alternative keybinding hint in bottom bar.|
 |capture.limit| int > 0 |50000| Set max number of captured dialogs (-l argument).|
 |capture.lookup|on \| off|off| Enable/Disable DNS resolution of captured packets IP addresses.|
 |capture.device|any \| \<interface\>|any|Set default capture interface (-d argument).|
