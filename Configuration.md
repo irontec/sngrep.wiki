@@ -1,7 +1,7 @@
 sngrep configuration is done using sngreprc file. This file contains one line directives that can change default sngrep behaviour. Configuration files are readed in this order
 
-* System-wide configuration: Usually /etc/sngreprc or /usr/local/etc/sngreprc
-* User configuration: $HOME/.sngreprc
+* System-wide configuration: Usually `/etc/sngreprc` or `/usr/local/etc/sngreprc`
+* User configuration: `$HOME/.sngreprc`
 
 #### Options
 Options are configured using `set` directive to modify its default value. This are the available options configurable via `set` directive:
