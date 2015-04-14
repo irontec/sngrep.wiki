@@ -42,7 +42,8 @@ Column configuration is also done using `set` directive. You can easily configur
 
 `set cl.column<index> <attribute>` (For example: `set cl.column7 time`)
 
-You can also change default display width using
+You can also change default display width using:
+
 `set cl.column<index>.width <value>` (For example: `set cl.column3.width 100`)
 
 Here's a list of Call attributes:
