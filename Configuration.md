@@ -40,7 +40,7 @@ Format: `set <option> <value>`
 #### Call List Columns
 Column configuration is also done using `set` directive. You can easily configure your columns during runtime and save displayed layout or configure them manually.
 
-`set column.<index> <attribute>` (For example: `set column.7 time`)
+`set cl.column<index> <attribute>` (For example: `set cl.column7 time`)
 
 
 Here's a list of Call attributes:
