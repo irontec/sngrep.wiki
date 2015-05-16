@@ -34,8 +34,7 @@ Format: `set <option> <value>`
 |cf.highlight| bold \| reverse|bold|Change current message arrow highlight mode. |
 |cf.scrollstep| int |4|Change default scrolling steps in Call List.|
 |cr.scrollstep| int |10|Change default scrolling steps in Call Raw.|
-|filter.enable|on \| off|off|Start with filters enabled.|
-|filter.\<method\>|on \| off|on|Default value for checkbox in filter screen.|
+|filter.methods| all methods| method(s)|Default value for checkboxs in filter screen.|
 
 #### Call List Columns
 Column configuration is also done using `set` directive. You can easily configure your columns during runtime and save displayed layout or configure them manually.
