@@ -4,15 +4,19 @@ Binaries are built only for amd64 and i386 architectures right now with all supp
 
 ###### Debian
 Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
-Replace _dist_ with **squeeze**, **wheezy** or **jessie**
+Use your distrubution source line
 
-<pre>deb http://packages.irontec.com/debian <i>dist</i> main</pre>
+<pre>deb http://packages.irontec.com/debian squeeze main
+deb http://packages.irontec.com/debian wheezy main
+deb http://packages.irontec.com/debian jessie main</pre>
 
 ###### Ubuntu
 Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
-Replace _dist_ with **trusty**, **precise** or **utopic**
+Use your distrubution source line
 
-<pre>deb http://packages.irontec.com/ubuntu <i>dist</i> main</pre>
+<pre>deb http://packages.irontec.com/ubuntu trusty main
+deb http://packages.irontec.com/ubuntu precise main
+deb http://packages.irontec.com/ubuntu utopic main</pre>
 
 Install Repository key
 
@@ -42,3 +46,6 @@ Add Irontec repositories public key:
 And install the package
 
     yum install sngrep
+
+## Gentoo
+You can find an unofficial ebuilds for sngrep at [[Gentoo Bugtracker System|https://bugs.gentoo.org/show_bug.cgi?id=534780]]
