@@ -1,5 +1,7 @@
 ## Debian / Ubuntu
-You can use Irontec repositories for some of Debian and Ubuntu releases. <br/>
+
+If you're using a recent version of Debian/Ubuntu, you can find sngrep in the official Debian/Ubuntu repositories.
+Otheriwse, you can use Irontec repositories for some of Debian and Ubuntu releases. <br/>
 Binaries are built only for amd64 and i386 architectures right now with all supported features enabled.
 
 ###### Debian
