@@ -99,7 +99,7 @@ Action can be one of the following:
 |hnpage|Ctrl-D|Half next page|
 |hppage|Ctrl-U|Half previous page|
 |begin|Home,Ctrl-A|Move to the begining of field|
-|end|End,Ctrl-F|Move to the end of field|
+|end|End,Ctrl-E|Move to the end of field|
 |pfield|Tab|Move to previous field|
 |nfield|Tab|Move to next field|
 |clear|Ctrl-U|Clear current field|
