@@ -68,7 +68,7 @@ There are some arguments that can be used from the command line to change the de
 * `<match expression>`: Match given expression in Messages' payload. If one request message matches the given expression, the following messages within the same dialog will be also captured.
 * `<bpf filter>`: Filter captured/readed packets using a [BPF filter](http://biot.com/capstats/bpf.html)
 
-For example, capturing all SIP packets from all devices that has source or destiny port 5060
+For example, capturing all SIP packets from all devices that has source or destination port 5060
 
     sngrep port 5060
 
