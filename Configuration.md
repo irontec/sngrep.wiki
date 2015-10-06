@@ -21,14 +21,14 @@ Format: `set <option> <value>`
 |capture.device|any \| \<interface\>|any|Set default capture interface (-d argument).|
 |capture.outfile| \<filename\>||Set default capture dump file (-O argument).|
 |capture.keyfile| \<filename\>||Default capture keyfile for TLS transport (-k argument).|
-|capture.rtp| on\| off|on|Store captured RTP packets allowing to save them later. (-r argument).|
+|capture.rtp| on\| off|off|Store captured RTP packets allowing to save them later. (-r argument).|
 |sip.ignoreicomplete| on \| off|on| Ingore dialogs not starting with some Request Methods.|
 |sip.calls| on \| off|off| Ingore dialogs not starting with INVITE Method.|
 |sngrep.savepath| \<path\>|$HOME|Default path in save dialog|
 |sngrep.displayhost|  on \| off|off| Show resolved hostnames instead of IPs (requires capture.lookup).|
-|cl.filter| \<text\>||Set default display filter on startup|
 |cl.noexitprompt| on \| off|off|Disable exit confirmation prompt.|
 |cl.scrollstep| int |10|Change default scrolling steps in Call List.|
+|cl.colorattr| on \| off|on|Display color in attributes in Call List.|
 |cf.forceraw| on \| off|on|Display Payload preview in Call Flow.|
 |cf.rawminwidth| int|40|Minimun number of columns Payload preview will use.|
 |cf.splitcallid| on \| off|off|One Column = One address in Call Flow.|
