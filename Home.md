@@ -51,7 +51,7 @@ OSX users can install sngrep using [homebrew](https://github.com/Homebrew/homebr
 ### Command line arguments
 There are some arguments that can be used from the command line to change the default sngrep behaviour
 
-     sngrep [-hVciv] [-IO pcap_dump] [-d dev] [-l limit] [-k keyfile] [<match expression>] [<bpf filter>]
+     sngrep [-hVciv] [-HL udp:address:port] [-IO pcap_dump] [-d dev] [-l limit] [-k keyfile] [<match expression>] [<bpf filter>]
 
 * `-h or --help`: Display help and usage information
 * `-V or --version`: Display version information
