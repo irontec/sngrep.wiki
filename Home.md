@@ -65,6 +65,8 @@ There are some arguments that can be used from the command line to change the de
 * `-v or --invert`: Invert match expression
 * `-N or --no-interface`: Don't display sngrep interface, just capture
 * `-q or --quiet`: Don't print captured dialogs in no interface mode
+* `-H or --eep-send`: Send captured data to other Homer/sngrep (udp:10.10.10.10:9060)
+* `-L or --eep-listen`: Received captured data from other captagent/sngrep (udp:10.10.10.10:9060)
 * `<match expression>`: Match given expression in Messages' payload. If one request message matches the given expression, the following messages within the same dialog will be also captured.
 * `<bpf filter>`: Filter captured/readed packets using a [BPF filter](http://biot.com/capstats/bpf.html)
 
