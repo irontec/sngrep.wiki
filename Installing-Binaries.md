@@ -53,3 +53,15 @@ And install the package
 
 ## Gentoo
 You can find an unofficial ebuilds for sngrep at [[Gentoo Bugtracker System|https://bugs.gentoo.org/show_bug.cgi?id=534780]] (Thanks to spacedream)
+
+Feel free to vote if you would like to see sngrep be part of Gentoo portage tree.
+
+## Arch
+You can find an unofficial PKGBUILD for Arch at [ArchLinux User Repositories](https://aur.archlinux.org/packages/sngrep/) (thanks to w1ngnutt)
+
+Feel free to vote if you would like to see sngrep at official Arch repositories.
+
+## OSX
+OSX users can install sngrep using [homebrew](https://github.com/Homebrew/homebrew)
+
+    brew install sngrep
