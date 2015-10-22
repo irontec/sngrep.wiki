@@ -23,10 +23,14 @@ Syntax on SIP messages
 (http://irontec.github.io/sngrep/images/msg_diff.png)
 
 ## Other dialogs
+#### Settings
+![settings](http://irontec.github.io/sngrep/images/settings.png)
 #### Column List selection
 ![column_select](http://irontec.github.io/sngrep/images/column_select.png)
 #### Filters dialog
 ![filtering](http://irontec.github.io/sngrep/images/filtering.png)
 #### Save dialog
 ![save](http://irontec.github.io/sngrep/images/save.png)
+#### Stats
+![stats](http://irontec.github.io/sngrep/images/stats.png)
 
