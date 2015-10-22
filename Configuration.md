@@ -37,6 +37,13 @@ Format: `set <option> <value>`
 |cr.scrollstep| int |10|Change default scrolling steps in Call Raw.|
 |filter.methods| all methods| method(s)|Default value for checkboxs in filter screen.|
 
+#### Alias
+Alias can be handy to replace addresses with a label in flow columns. This was designed to improve the understanding of the message source and destination in flows. You can toggle between addresses and alias with _togglealias_ (defaults to `a`, see keybindings below)
+
+Format: `alias <address> <text>` 
+
+Also, addresses with the same alias will be displayed in one column in Call flow _compress_ mode (default `s`, see keybindings below)
+
 #### Call List Columns
 Column configuration is also done using `set` directive. You can easily configure your columns during runtime and save displayed layout or configure them manually.
 
@@ -75,7 +82,7 @@ Here's a list of Call attributes:
 #### Keybindings
 All sngrep keybindings can be configured using `bind` and `unbind` directives. Each screens handles a couple of actions, which can have multiple key binded. You can remove default keybindings and remap the same key to other actions.
 
-`bind <action> <keycode>`
+`bind <action> <keycode>` <br/>
 `unbind <action> <keycode>`
 
 Keycode can be:
@@ -107,6 +114,7 @@ Action can be one of the following:
 |togglesyntax|F8,C|Toggle Payload syntax|
 |colormode|F7,c|Change arrows color mode|
 |togglehostname|F9|Toggle displaying hostnames|
+|togglealias|a|Toggle displaying addresses alias (see `address` directive)|
 |pause|p|Pause online capture|
 |prevscreen|Esc,q,Q|Go to previous screen|
 |help|F1,h,H,?|Show help popup for current screen|
