@@ -20,7 +20,7 @@ Use your distrubution source line
 
 <pre>deb http://packages.irontec.com/ubuntu trusty main
 deb http://packages.irontec.com/ubuntu precise main
-deb http://packages.irontec.com/ubuntu utopic main</pre>
+deb http://packages.irontec.com/ubuntu vivid main</pre>
 
 Install Repository key
 
