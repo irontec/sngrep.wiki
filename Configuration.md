@@ -16,7 +16,7 @@ Format: `set <option> <value>`
 |syntax.tag| on \| off|off| Enable/Disable tag syntax highlighting.|
 |syntax.branch| on \| off|off| Enable/Disable branch syntax highlighting.|
 |hintkeyalt| on \| off|off| Display alternative keybinding hint in bottom bar.|
-|capture.limit| int > 0 |50000| Set max number of captured dialogs (-l argument).|
+|capture.limit| int > 0 |20000| Set max number of captured dialogs (-l argument).|
 |capture.lookup|on \| off|off| Enable/Disable DNS resolution of captured packets IP addresses.|
 |capture.device|any \| \<interface\>|any|Set default capture interface (-d argument).|
 |capture.outfile| \<filename\>||Set default capture dump file (-O argument).|
