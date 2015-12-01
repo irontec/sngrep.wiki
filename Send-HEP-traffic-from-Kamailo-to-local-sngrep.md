@@ -23,6 +23,10 @@ route {
     sip_trace();
     setflag(22);
 }
+
+onreply_route {
+        sip_trace();
+}
 ```
 
 * Reload your kamailio to apply new configuration
