@@ -23,9 +23,12 @@ route {
     sip_trace();
     setflag(22);
 }
+```
 
+* On Kamailio working as sipcature collector, may be required to also trace responses
+```
 onreply_route {
-        sip_trace();
+    sip_trace();
 }
 ```
 
