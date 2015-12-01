@@ -25,7 +25,7 @@ route {
 }
 ```
 
-* On Kamailio working as sipcature collector, It should be required to also trace responses. Also, in this kind of Kamailio that doesn't works as proxy, order of messages may not 
+* On Kamailio working as sipcature collector, It should be required to also trace responses. Also, in this kind of Kamailio that doesn't works as proxy, order of messages may not be received in the same order they were originally sent.
 ```
 onreply_route {
     sip_trace();
