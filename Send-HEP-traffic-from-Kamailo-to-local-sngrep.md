@@ -1,4 +1,4 @@
-*A the time writing 1.2.0 has not been released. This will only work with complied sngrep from master branch*
+*At the time writing 1.2.0 has not been released. This will only work with complied sngrep from master branch*
 
 This mini tutorial will allow sngrep to received kamailio packets and can be used to debug received TLS, HEP or SIP packets. HEPv2 support in sngrep is still under testing and this compatibility may or may not work.
 
