@@ -51,6 +51,19 @@ And install the package
 
     yum install sngrep
 
+## Alpine Linux
+You can find sngrep in testing repositories. (Thx Francesco Colista!)
+
+Decomment testing repository from /etc/apk/repositories or [add it](http://wiki.alpinelinux.org/wiki/Alpine_Linux_package_management#Packages_and_Repositories)
+ 
+Update your package list
+
+    apk update
+
+Install sngrep
+
+    apk add sngrep
+
 ## Gentoo
 You can find an unofficial ebuilds for sngrep at [[Gentoo Bugtracker System|https://bugs.gentoo.org/show_bug.cgi?id=534780]] (Thanks to spacedream)
 
