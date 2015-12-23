@@ -52,9 +52,9 @@ And install the package
     yum install sngrep
 
 ## Alpine Linux
-You can find sngrep in testing repositories. (Thx Francesco Colista!)
+sngrep is available in community repositories starting from Alphine v3.3 (Thx Francesco Colista!)
 
-Decomment testing repository from /etc/apk/repositories or [add it](http://wiki.alpinelinux.org/wiki/Alpine_Linux_package_management#Packages_and_Repositories)
+Decomment community repository from /etc/apk/repositories (if commented)
  
 Update your package list
 
