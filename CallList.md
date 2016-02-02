@@ -9,6 +9,7 @@ You can move between dialogs with _arrow keys_ and selected them using _Spacebar
 Keybindings:
 * **Arrow keys**: Move through the list
 * **Enter**: Display current or selected dialog(s) message flow
+* **A**: Auto scroll to new calls
 * **F2 or s**: Save selected/all dialog(s) to a PCAP file
 * **F3 or / or TAB**: Enter a display filter. This filter will be applied to the text lines in the list
 * **F4 or x**: Display current selected dialog and its related one.
