@@ -8,7 +8,7 @@ Binaries are built only for amd64 and i386 architectures right now with all supp
 
 ###### Debian
 Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
-Use your distrubution source line
+Use your distrubution source line (only one of these)
 
 <pre>deb http://packages.irontec.com/debian squeeze main
 deb http://packages.irontec.com/debian wheezy main
@@ -16,7 +16,7 @@ deb http://packages.irontec.com/debian jessie main</pre>
 
 ###### Ubuntu
 Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
-Use your distrubution source line
+Use your distrubution source line (only one of these)
 
 <pre>deb http://packages.irontec.com/ubuntu trusty main
 deb http://packages.irontec.com/ubuntu precise main
@@ -37,11 +37,11 @@ You can use Irontec repositories for some of CentOS (5,6,7), Fedora (20,21) and 
 Binaries are built only for amd64 and i386 architectures without SSL support.
 
 Add Irontec repo information to _/etc/yum.repos.d/irontec.repo_ <br/>
-Replace _dist_ with **centos**, **fedora** or **rhel**.
+Replace <i><b>dist</b></i> with **centos**, **fedora** or **rhel**.
 
 <pre>[irontec]
 name=Irontec RPMs repository
-baseurl=http://packages.irontec.com/<i>dist</i>/$releasever/$basearch/</pre>
+baseurl=http://packages.irontec.com/<i><b>dist</b></i>/$releasever/$basearch/</pre>
 
 Add Irontec repositories public key:
 
