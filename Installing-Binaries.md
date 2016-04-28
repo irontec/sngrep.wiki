@@ -37,7 +37,6 @@ You can use Irontec repositories for some of CentOS (5,6,7), Fedora (20,21) and 
 Binaries are built only for amd64 and i386 architectures without SSL support.
 
 Add Irontec repo information to _/etc/yum.repos.d/irontec.repo_ <br/>
-Replace <i><b>dist</b></i> with **centos**, **fedora** or **rhel**.
 
 For Centos:
 <pre>[irontec]
