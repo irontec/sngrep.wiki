@@ -43,12 +43,12 @@ For Centos:
 name=Irontec RPMs repository
 baseurl=http://packages.irontec.com/centos/$releasever/$basearch/</pre>
 
-For Fedora
+For Fedora:
 <pre>[irontec]
 name=Irontec RPMs repository
 baseurl=http://packages.irontec.com/fedora/$releasever/$basearch/</pre>
 
-For Red Hat Enterprise Linux
+For Red Hat Enterprise Linux:
 <pre>[irontec]
 name=Irontec RPMs repository
 baseurl=http://packages.irontec.com/rhel/$releasever/$basearch/</pre>
