@@ -39,9 +39,20 @@ Binaries are built only for amd64 and i386 architectures without SSL support.
 Add Irontec repo information to _/etc/yum.repos.d/irontec.repo_ <br/>
 Replace <i><b>dist</b></i> with **centos**, **fedora** or **rhel**.
 
+For Centos:
 <pre>[irontec]
 name=Irontec RPMs repository
-baseurl=http://packages.irontec.com/<i><b>dist</b></i>/$releasever/$basearch/</pre>
+baseurl=http://packages.irontec.com/centos/$releasever/$basearch/</pre>
+
+For Fedora
+<pre>[irontec]
+name=Irontec RPMs repository
+baseurl=http://packages.irontec.com/fedora/$releasever/$basearch/</pre>
+
+For Red Hat Enterprise Linux
+<pre>[irontec]
+name=Irontec RPMs repository
+baseurl=http://packages.irontec.com/rhel/$releasever/$basearch/</pre>
 
 Add Irontec repositories public key:
 
