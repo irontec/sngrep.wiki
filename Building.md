@@ -17,6 +17,42 @@ Install required packages from repository:
 
     # pacman -Sy ncurses libpcap openssl git gcc sed make
 
+### Mac OS X
+
+Install [MacPorts](https://www.macports.org/):
+
+  * https://www.macports.org/install.php
+
+Install main dependencies:
+
+```
+port install pkgconfig
+port install libpcap
+port install ncurses
+```
+
+Install optional dependencies:
+
+```
+port install pcre
+port install openssl
+```
+
+Ncurses library on Mac OS X has wide character support (unicode) by
+default, there is no ncursesw library.
+
+To enable support for PCRE and SSL/TLS: in order to find the
+include files and libraries installed by macports, before executing
+any command for compiling from sources, do:
+
+```
+export CFLAGS=$(pkg-config --cflags libpcre openssl)
+export LDFLAGS=$(pkg-config --libs libpcre openssl)
+```
+
+Whenever an upgrade is performed, do the exports commands every time
+before running **configure**.
+
 ## Compiling the sources
 Clone the github repository and check that all prerequisites are fulfilled.
 
