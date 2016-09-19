@@ -53,25 +53,26 @@ OSX users can install sngrep using [homebrew](https://github.com/Homebrew/homebr
 ### Command line arguments
 There are some arguments that can be used from the command line to change the default sngrep behaviour
 
-     sngrep [-hVciv] [-HL udp:address:port] [-IO pcap_dump] [-d dev] [-l limit] [-k keyfile] [<match expression>] [<bpf filter>]
+    sngrep [-hVcivNqrD] [-IO pcap_dump] [-d dev] [-l limit] [-k keyfile] [-LH capture_url] [<match expression>] [<bpf filter>]
 
-* `-h or --help`: Display help and usage information
-* `-V or --version`: Display version information
-* `-I or --input <filename.pcap>`: Read packets from pcap file instead of network devices. This option can be used with bpf filters
-* `-O or --output <filename.pcap>`: Save all captured packets to a pcap file
-* `-d or --device <device>`: Live capture from network device (by default, sngrep captures from all devices)
-* `-k or --keyfile <keyfile.pem>`: Use private keyfile to decrypt TLS captured packets
-* `-c or --calls`: Only display dialogs starting with an INVITE request
-* `-l or --limit`: Change default capture limit
-* `-i or --icase`: Make match expression case insensitive
-* `-v or --invert`: Invert match expression
-* `-N or --no-interface`: Don't display sngrep interface, just capture
-* `-q or --quiet`: Don't print captured dialogs in no interface mode
-* `-D or --dump-config`: Print configured keybindings and settings after reading system and user resource files.
-* `-H or --eep-send`: Send captured data to other Homer/sngrep (udp:10.10.10.10:9060)
-* `-L or --eep-listen`: Received captured data from other captagent/sngrep (udp:10.10.10.10:9060)
-* `<match expression>`: Match given expression in Messages' payload. If one request message matches the given expression, the following messages within the same dialog will be also captured.
-* `<bpf filter>`: Filter captured/readed packets using a [BPF filter](http://biot.com/capstats/bpf.html)
+* `-h --help`: This usage
+* `-V --version`: Version information
+* `-d --device`: Use this capture device instead of default
+* `-I --input`: Read captured data from pcap file
+* `-O --output`: Write captured data to pcap file
+* `-c --calls`: Only display dialogs starting with INVITE
+* `-r --rtp`: Capture RTP packets payload
+* `-l --limit`: Set capture limit to N dialogs
+* `-i --icase`: Make <match expression> case insensitive
+* `-v --invert`: Invert <match expression>
+* `-N --no-interface`: Don't display sngrep interface, just capture
+* `-q --quiet`: Don't print captured dialogs in no interface mode
+* `-D --dump-config`: Print active configuration settings and exit
+* `-f --config`: Read configuration from file
+* `-R --rotate`: Rotate calls when capture limit have been reached.
+* `-H --eep-send`: Homer sipcapture url (udp:X.X.X.X:XXXX)
+* `-L --eep-listen`: Listen for encapsulated packets (udp:X.X.X.X:XXXX)
+* `-k --keyfile`: RSA private keyfile to decrypt captured packets
 
 For example, capturing all SIP packets from all devices that has source or destination port 5060
 
