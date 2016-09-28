@@ -85,6 +85,10 @@ Or displaying SIP packets from eth0 device that has as source or destiny 192.168
 Or displaying all SIP packets for a given host in sip_capture.pcap PCAP file
  
     sngrep -I /tmp/sip_capture.pcap host 10.10.1.50 
+
+Linux users may add capture permissions to sngrep to avoid run it as root
+
+    setcap 'CAP_NET_RAW+eip CAP_NET_ADMIN+eip' /usr/local/bin/sngrep
  
 ### Interface
 There are multiple windows to provide different information:
