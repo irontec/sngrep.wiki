@@ -36,6 +36,7 @@ Format: `set <option> <value>`
 |cf.scrollstep| int |4|Change default scrolling steps in Call List.|
 |cr.scrollstep| int |10|Change default scrolling steps in Call Raw.|
 |filter.methods| all methods| method(s)|Default value for checkboxs in filter screen.|
+|filter.payload| string | |Default value for payload display filter|
 
 #### Alias
 Alias can be handy to replace addresses with a label in flow columns. This was designed to improve the understanding of the message source and destination in flows. You can toggle between addresses and alias with _togglealias_ (defaults to `a`, see keybindings below)
