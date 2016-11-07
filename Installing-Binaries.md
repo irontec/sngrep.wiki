@@ -88,3 +88,8 @@ Feel free to vote if you would like to see sngrep at official Arch repositories.
 OSX users can install sngrep using [homebrew](https://github.com/Homebrew/homebrew)
 
     brew install sngrep
+
+## OpenWRT/LEDE
+You can use official repositories for installing sngrep using:
+
+    opkg install sngrep
