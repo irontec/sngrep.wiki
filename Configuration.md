@@ -29,6 +29,9 @@ Format: `set <option> <value>`
 |cl.noexitprompt| on \| off|off|Disable exit confirmation prompt.|
 |cl.scrollstep| int |10|Change default scrolling steps in Call List.|
 |cl.colorattr| on \| off|on|Display color in attributes in Call List.|
+|cl.autoscroll| on \| off|on|Scroll Call List automatically when new rows appear.|
+|cl.sortfield| fieldname |index|Call List sort field (see below a list of field names).|
+|cl.sortorder| asc \| desc |asc|Call List sort order.|
 |cf.forceraw| on \| off|on|Display Payload preview in Call Flow.|
 |cf.rawminwidth| int|40|Minimun number of columns Payload preview will use.|
 |cf.splitcallid| on \| off|off|One Column = One address in Call Flow.|
@@ -73,13 +76,13 @@ Here's a list of Call attributes:
 |date|10|Date in YYYY/MM/DD format.|
 |time|8|Time in HH:MM:SS format.|
 |method|15|Request Method or Response code of SIP message.|
-|sdpaddress|22|First SDP address if message has sdp content.|
-|sdpport|5|First SDP port if message has sdp content.|
 |transport|3|SIP transport (UDP\|TCP\|TLS\|..)|
 |msgcnt|5|Number of messages in the dialog.|
 |state|19|Call State (if dialog is a call)|
 |convdur|7|Conversation duration (since first 200 OK to BYE) |
 |totaldur|8|Total call duration (since INVITE to last message)|
+|reason|25|SIP Reason header text|
+|warning|4|SIP Warning header code|
 
 #### Keybindings
 All sngrep keybindings can be configured using `bind` and `unbind` directives. Each screens handles a couple of actions, which can have multiple key binded. You can remove default keybindings and remap the same key to other actions.
