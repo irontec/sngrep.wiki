@@ -20,7 +20,8 @@ Use your distrubution source line (only one of these)
 
 <pre>deb http://packages.irontec.com/ubuntu trusty main
 deb http://packages.irontec.com/ubuntu precise main
-deb http://packages.irontec.com/ubuntu vivid main</pre>
+deb http://packages.irontec.com/ubuntu vivid main
+deb http://packages.irontec.com/ubuntu xenial main</pre>
 
 Install Repository key
 
