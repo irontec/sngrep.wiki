@@ -3,6 +3,10 @@ sngrep configuration is done using sngreprc file. This file contains one line di
 * System-wide configuration: Usually `/etc/sngreprc` or `/usr/local/etc/sngreprc`
 * User configuration: `$HOME/.sngreprc`
 
+#### Comments
+For any of this configuration files, empty lines or lines starting with # will be totally ignored.
+Inline comments (at the end of a configuration setting) are not supported.
+
 #### Options
 Options are configured using `set` directive to modify its default value. This are the available options configurable via `set` directive:
 
