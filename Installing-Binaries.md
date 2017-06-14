@@ -1,6 +1,6 @@
 ## Debian / Ubuntu
 
- **If you're using a recent version of Debian/Ubuntu, you can find sngrep in the official Debian/Ubuntu repositories. (thanks to @linuxmaniac)**
+ **If you're using a recent version of Debian/Ubuntu, you can find sngrep in the official Debian/Ubuntu repositories. (thanks to [@linuxmaniac](https://github.com/linuxmaniac))**
 
 Otheriwse, you can use Irontec repositories for some of Debian and Ubuntu releases. <br/>
 
