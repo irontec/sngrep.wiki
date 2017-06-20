@@ -45,6 +45,9 @@ set eep.listen.address 127.0.0.1
 set eep.listen.port 9061
 ```
 
+If your capagent send CorrelationID enable this option
+`set eep.listen.uuid on`
+
 * Run sngrep and you'll see received packets from kamailio 
 
 
