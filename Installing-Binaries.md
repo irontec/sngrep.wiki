@@ -8,20 +8,23 @@ Binaries are built only for amd64 and i386 architectures right now with all supp
 
 ###### Debian
 Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
-Use your distrubution source line (only one of these)
+Use your distrubution source line (**only one of these**)
 
 <pre>deb http://packages.irontec.com/debian squeeze main
 deb http://packages.irontec.com/debian wheezy main
-deb http://packages.irontec.com/debian jessie main</pre>
+deb http://packages.irontec.com/debian jessie main
+deb http://packages.irontec.com/debian stretch main</pre>
 
 ###### Ubuntu
 Add Irontec repositories entry in your _/etc/apt/sources.list_ <br/>
-Use your distrubution source line (only one of these)
+Use your distrubution source line (**only one of these**)
 
 <pre>deb http://packages.irontec.com/ubuntu trusty main
 deb http://packages.irontec.com/ubuntu precise main
 deb http://packages.irontec.com/ubuntu vivid main
-deb http://packages.irontec.com/ubuntu xenial main</pre>
+deb http://packages.irontec.com/ubuntu xenial main
+deb http://packages.irontec.com/ubuntu zesty main
+deb http://packages.irontec.com/ubuntu artful main</pre>
 
 Install Repository key
 
