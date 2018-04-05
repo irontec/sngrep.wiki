@@ -42,6 +42,7 @@ Format: `set <option> <value>`
 |cf.highlight| bold \| reverse|bold|Change current message arrow highlight mode. |
 |cf.scrollstep| int |4|Change default scrolling steps in Call List.|
 |cr.scrollstep| int |10|Change default scrolling steps in Call Raw.|
+|cr.nonascii | string |.|Character to print non-ascii characters in SIP payload.|
 |cl.autoscroll| on \| off|off|Enable/disable autoscroll.|
 |filter.methods| all methods| method(s)|Default value for checkboxs in filter screen.|
 |filter.payload| string | |Default value for payload display filter|
