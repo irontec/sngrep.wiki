@@ -20,9 +20,7 @@ Keybindings:
 
 You can do a simple matching filter pressing TAB or / . If you need more specific filter options, use the filtering screen:
 
-[![filtering](http://irontec.github.io/sngrep/images/filtering.png)]
-(http://irontec.github.io/sngrep/images/filtering.png)
+[![filtering](http://irontec.github.io/sngrep/images/filtering.png)](http://irontec.github.io/sngrep/images/filtering.png)
 
 You can also change the displayed columns, setting them on configuration file, or during execution using the column selector:
-[![column_select](http://irontec.github.io/sngrep/images/column_select.png)]
-(http://irontec.github.io/sngrep/images/column_select.png)
+[![column_select](http://irontec.github.io/sngrep/images/column_select.png)](http://irontec.github.io/sngrep/images/column_select.png)
