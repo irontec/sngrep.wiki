@@ -65,6 +65,10 @@ And install the package
 
     yum install sngrep
 
+If you find trouble installing due to gpg errors try
+
+    yum --nogpgcheck install sngrep
+
 ## Alpine Linux
 sngrep is available in community repositories starting from Alpine v3.3 (Thx Francesco Colista!)
 
