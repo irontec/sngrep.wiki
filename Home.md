@@ -88,7 +88,11 @@ Or displaying all SIP packets for a given host in sip_capture.pcap PCAP file
 
 Linux users may add capture permissions to sngrep to avoid run it as root
 
-    setcap 'CAP_NET_RAW+eip' /usr/local/bin/sngrep or setcap 'CAP_NET_RAW+eip' /usr/bin/sngrep
+    setcap 'CAP_NET_RAW+eip' /usr/local/bin/sngrep
+    
+    if the above does not work, try this:
+
+    setcap 'CAP_NET_RAW+eip' /usr/bin/sngrep
  
 ### Interface
 There are multiple windows to provide different information:
