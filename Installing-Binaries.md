@@ -37,7 +37,7 @@ Install the package
 
     
 ## CentOS / Fedora / RHEL
-You can use Irontec repositories for some of CentOS (5,6,7), Fedora (20,21) and Red Hat versions (5,6,7). <br/>
+You can use Irontec repositories for some of CentOS (5,6,7,8), Fedora (20,21) and Red Hat versions (5,6,7,8). <br/>
 Binaries are built only for amd64 and i386 architectures without SSL support.
 
 Add Irontec repo information to _/etc/yum.repos.d/irontec.repo_ <br/>
