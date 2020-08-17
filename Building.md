@@ -4,7 +4,7 @@ Install required packages from repository:
     
     # apt-get update
     # apt-get install git autoconf automake gcc make \
-      libncursesw5-dev libpcap-dev libssl-dev libpcre3-dev
+      libncursesw5-dev libncurses5-dev libpcap-dev libssl-dev libpcre3-dev
 
 ### CentOS/Fedora
 Install required packages from repository:
