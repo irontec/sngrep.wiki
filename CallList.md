@@ -18,6 +18,7 @@ Keybindings:
 * **F9 or l**: Turn on/off address resolution if enabled
 * **F10 or t**: Select displayed columns 
 * **< or >**: Choose sort direction and which column to use for sorting
+* **Z**: Swap sort direction
 
 You can do a simple matching filter pressing TAB or / . If you need more specific filter options, use the filtering screen:
 
