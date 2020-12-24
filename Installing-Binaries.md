@@ -13,6 +13,7 @@ Use your distrubution source line (**only one of these**)
 <pre>deb http://packages.irontec.com/debian squeeze main
 deb http://packages.irontec.com/debian wheezy main
 deb http://packages.irontec.com/debian jessie main
+deb http://packages.irontec.com/debian buster main
 deb http://packages.irontec.com/debian stretch main</pre>
 
 ###### Ubuntu
