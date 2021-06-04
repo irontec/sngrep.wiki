@@ -46,6 +46,7 @@ Format: `set <option> <value>`
 |cl.autoscroll| on \| off|off|Enable/disable autoscroll.|
 |filter.methods| all methods| method(s)|Default value for checkboxs in filter screen.|
 |filter.payload| string | |Default value for payload display filter|
+|aliasport| on \| off|off|Take port into account when using aliases|
 
 #### Alias
 Alias can be handy to replace addresses with a label in flow columns. This was designed to improve the understanding of the message source and destination in flows. You can toggle between addresses and alias with _togglealias_ (defaults to `a`, see keybindings below)
@@ -53,6 +54,9 @@ Alias can be handy to replace addresses with a label in flow columns. This was d
 Format: `alias <address> <text>` 
 
 Also, addresses with the same alias will be displayed in one column in Call flow _compress_ mode (default `s`, see keybindings below)
+
+If `aliasport` setting set to `on` then format may be the following:
+`alias <address>:<port> <text>`
 
 #### Call List Columns
 Column configuration is also done using `set` directive. You can easily configure your columns during runtime and save displayed layout or configure them manually.
