@@ -53,6 +53,18 @@ export LDFLAGS=$(pkg-config --libs libpcre openssl)
 Whenever an upgrade is performed, do the exports commands every time
 before running **configure**.
 
+### NetBSD
+Install required packages from repository:
+```
+pkgin install autoconf automake
+```
+Configure command must be run with CFLAGS AND LDFLAGS:
+```
+CFLAGS="-D_NETBSD_SOURCE -D_XOPEN_SOURCE=600 -I/usr/pkg/include/ncursesw -I/usr/pkg/include" \
+LDFLAGS="-L/usr/pkg/lib -lpcre -lssl -lcrypto -Wl,-R/usr/pkg/lib -lncursesw" \
+./configure --with-openssl --with-gnutls --enable-unicode --with-pcre
+```
+
 ## Compiling the sources
 Clone the github repository and check that all prerequisites are fulfilled.
 
