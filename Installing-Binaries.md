@@ -36,8 +36,8 @@ Install the package
     apt-get install sngrep
 
     
-## CentOS / Fedora / RHEL
-You can use Irontec repositories for some of CentOS (5,6,7,8), Fedora (20,21) and Red Hat versions (5,6,7,8). <br/>
+## CentOS / RHEL
+You can use Irontec repositories for some of CentOS (5,6,7,8) and Red Hat versions (5,6,7,8). <br/>
 Binaries are built only for amd64 and i386 architectures without SSL support.
 
 Add Irontec repo information to _/etc/yum.repos.d/irontec.repo_ <br/>
@@ -46,11 +46,6 @@ For Centos:
 <pre>[irontec]
 name=Irontec RPMs repository
 baseurl=http://packages.irontec.com/centos/$releasever/$basearch/</pre>
-
-For Fedora:
-<pre>[irontec]
-name=Irontec RPMs repository
-baseurl=http://packages.irontec.com/fedora/$releasever/$basearch/</pre>
 
 For Red Hat Enterprise Linux:
 <pre>[irontec]
@@ -68,6 +63,19 @@ And install the package
 If you find trouble installing due to gpg errors try
 
     yum --nogpgcheck install sngrep
+
+## Fedora Linux
+
+sngrep is available from the [[community build server|https://copr.fedorainfracloud.org/coprs/irontec/sngrep/]] <br/>
+
+Enable the repository
+
+    dnf copr enable irontec/sngrep
+
+Install sngrep package
+
+    dnf install sngrep
+
 
 ## Alpine Linux
 sngrep is available in community repositories starting from Alpine v3.3 (Thx Francesco Colista!)
