@@ -43,9 +43,18 @@ Enable the repository
 
     dnf copr enable irontec/sngrep
 
+or 
+
+    yum copr enable irontec/sngrep
+
+
 Install sngrep package
 
     dnf install sngrep
+
+or
+
+    yum install sngrep
 
 
 ## Alpine Linux
