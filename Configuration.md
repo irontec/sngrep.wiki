@@ -28,7 +28,7 @@ Format: `set <option> <value>`
 |capture.rtp| on\| off|off|Store captured RTP packets allowing to save them later. (-r argument).|
 |sip.ignoreicomplete| on \| off|on| Ingore dialogs not starting with some Request Methods.|
 |sip.calls| on \| off|off| Ingore dialogs not starting with INVITE Method.|
-|sngrep.savepath| \<path\>|$HOME|Default path in save dialog|
+|sngrep.savepath| \<path\>|$HOME|Default path in save dialog.|
 |sngrep.displayhost|  on \| off|off| Show resolved hostnames instead of IPs (requires capture.lookup).|
 |cl.noexitprompt| on \| off|off|Disable exit confirmation prompt.|
 |cl.scrollstep| int |10|Change default scrolling steps in Call List.|
@@ -39,14 +39,15 @@ Format: `set <option> <value>`
 |cf.forceraw| on \| off|on|Display Payload preview in Call Flow.|
 |cf.rawminwidth| int|40|Minimun number of columns Payload preview will use.|
 |cf.splitcallid| on \| off|off|One Column = One address in Call Flow.|
-|cf.highlight| bold \| reverse|bold|Change current message arrow highlight mode. |
+|cf.highlight| bold \| reverse|bold|Change current message arrow highlight mode.|
 |cf.scrollstep| int |4|Change default scrolling steps in Call List.|
 |cr.scrollstep| int |10|Change default scrolling steps in Call Raw.|
 |cr.nonascii | string |.|Character to print non-ascii characters in SIP payload.|
 |cl.autoscroll| on \| off|off|Enable/disable autoscroll.|
 |filter.methods| all methods| method(s)|Default value for checkboxs in filter screen.|
-|filter.payload| string | |Default value for payload display filter|
-|aliasport| on \| off|off|Take port into account when using aliases|
+|filter.payload| string | |Default value for payload display filter.|
+|aliasport| on \| off|off|Take port into account when using aliases.|
+|displayalias| on \| off|off|Enable/Disable use of aliases.|
 
 #### Alias
 Alias can be handy to replace addresses with a label in flow columns. This was designed to improve the understanding of the message source and destination in flows. You can toggle between addresses and alias with _togglealias_ (defaults to `a`, see keybindings below)
