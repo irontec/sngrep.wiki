@@ -14,11 +14,12 @@ Keybindings:
 * **F4 or x**: Display current selected dialog and its related one.
 * **F5**: Clear call list
 * **F6 or r**: Display selected dialog(s) messages in raw text
-* **F7 or f**: Show advanded filters dialogs
+* **F7 or f**: Show advanced filters dialogs
 * **F9 or l**: Turn on/off address resolution if enabled
 * **F10 or t**: Select displayed columns 
 * **< or >**: Choose sort direction and which column to use for sorting
 * **Z**: Swap sort direction
+* **p**: Pause
 
 You can do a simple matching filter pressing TAB or / . If you need more specific filter options, use the filtering screen:
 
