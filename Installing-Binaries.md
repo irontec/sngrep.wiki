@@ -25,8 +25,9 @@ Use your distrubution source line (**only one of these**)
 deb http://packages.irontec.com/ubuntu precise main
 deb http://packages.irontec.com/ubuntu vivid main
 deb http://packages.irontec.com/ubuntu xenial main
-deb http://packages.irontec.com/ubuntu zesty main
-deb http://packages.irontec.com/ubuntu artful main</pre>
+deb http://packages.irontec.com/ubuntu bionic main
+deb http://packages.irontec.com/ubuntu focal main
+deb http://packages.irontec.com/ubuntu jammy main</pre>
 
 Install Repository key
 
