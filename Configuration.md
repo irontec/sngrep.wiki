@@ -26,6 +26,7 @@ Format: `set <option> <value>`
 |capture.outfile| \<filename\>||Set default capture dump file (-O argument).|
 |capture.keyfile| \<filename\>||Default capture keyfile for TLS transport (-k argument).|
 |capture.rtp| on\| off|off|Store captured RTP packets allowing to save them later. (-r argument).|
+|capture.eep| on\| off|off|Enable/Disable capture of HEP/EEP traffic.|
 |sip.ignoreicomplete| on \| off|on| Ingore dialogs not starting with some Request Methods.|
 |sip.calls| on \| off|off| Ingore dialogs not starting with INVITE Method.|
 |sngrep.savepath| \<path\>|$HOME|Default path in save dialog.|
