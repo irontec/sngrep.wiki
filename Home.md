@@ -3,7 +3,7 @@
 
 sngrep is a terminal tool that groups SIP (Session Initiation Protocol) Messages by Call-Id, and displays them in arrow flows similar to the used in SIP RFCs. 
 
-The aim of this tool is to make easier the process of learnig or debugging SIP.
+The aim of this tool is to make easier the process of learning or debugging SIP.
 
 Features:
 * Capture SIP packets from devices or read from PCAP file 
