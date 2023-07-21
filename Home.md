@@ -120,4 +120,7 @@ Most of the program windows have a help dialog with a brief description and usef
    a header must be present in of the dialogs referencing the other one.
    This header can be X-CID or X-Call-ID and must contain the Call-ID of the 
    other related dialog.</dd>
+  <dt>I can't see TLS flows even using the private key</dt>
+  <dd>sngrep only support a couple insecure cipthers (TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA and 
+   TLS_RSA_WITH_AES_256_GCM_SHA384), and needs to capture the initial TLS negotiation in order to decrypt the conversation. If you're using TLS v1.2 or greater with a DH or ECDH cipher, decrypting is impossible as these ciphers implement Perfect Forward Secrecy.</dd>
 </dl>
