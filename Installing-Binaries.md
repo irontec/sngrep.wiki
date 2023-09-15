@@ -92,3 +92,7 @@ OSX users can install sngrep using [homebrew](https://github.com/Homebrew/homebr
 You can use official repositories for installing sngrep using:
 
     opkg install sngrep
+
+## Static binaries
+
+Static binaries for i386 and amd64 can be found in https://packages.irontec.com/binaries/
