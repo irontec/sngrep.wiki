@@ -29,7 +29,7 @@ deb http://packages.irontec.com/ubuntu jammy main</pre>
 
 Install Repository key
 
-    wget http://packages.irontec.com/public.key -q -O - | apt-key add -
+     wget http://packages.irontec.com/public.key -q -O /etc/apt/trusted.gpg.d/irontec-debian-repository.asc
 
 Install the package
 
