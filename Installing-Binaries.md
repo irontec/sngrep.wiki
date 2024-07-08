@@ -25,7 +25,8 @@ Use your distrubution source line (**only one of these**)
 deb http://packages.irontec.com/ubuntu xenial main
 deb http://packages.irontec.com/ubuntu bionic main
 deb http://packages.irontec.com/ubuntu focal main
-deb http://packages.irontec.com/ubuntu jammy main</pre>
+deb http://packages.irontec.com/ubuntu jammy main
+deb http://packages.irontec.com/ubuntu noble main</pre>
 
 Install Repository key
 
