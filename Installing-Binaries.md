@@ -37,7 +37,7 @@ Install the package
     apt-get update
     apt-get install sngrep
 
-## Fedora / CentOS / RHEL Linux
+## Fedora / CentOS / RHEL Linux / AlmaLinux
 
 sngrep is available from the [[community build server|https://copr.fedorainfracloud.org/coprs/irontec/sngrep/]] <br/>
 
