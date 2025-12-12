@@ -29,8 +29,7 @@ Format: `set <option> <value>`
 |capture.eep| on\| off|off|Enable/Disable capture of HEP/EEP traffic.|
 |sip.ignoreicomplete| on \| off|on| Ingore dialogs not starting with some Request Methods.|
 |sip.calls| on \| off|off| Ingore dialogs not starting with INVITE Method.|
-|sngrep.savepath| \<path\>|$HOME|Default path in save dialog.|
-|sngrep.displayhost|  on \| off|off| Show resolved hostnames instead of IPs (requires capture.lookup).|
+|savepath| \<path\>|$HOME|Default path in save dialog.|
 |cl.noexitprompt| on \| off|off|Disable exit confirmation prompt.|
 |cl.scrollstep| int |10|Change default scrolling steps in Call List.|
 |cl.colorattr| on \| off|on|Display color in attributes in Call List.|
