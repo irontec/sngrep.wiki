@@ -31,6 +31,11 @@ deb http://packages.irontec.com/ubuntu noble main</pre>
 Install Repository key
 
      wget http://packages.irontec.com/public.key -q -O /etc/apt/trusted.gpg.d/irontec-debian-repository.asc
+  
+  Newer releases must use 256 key instead
+
+     wget http://packages.irontec.com/public-256.key -q -O /etc/apt/trusted.gpg.d/irontec-debian-repository.asc
+
 
 Install the package
 
